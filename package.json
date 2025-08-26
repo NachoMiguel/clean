@@ -1,0 +1,22 @@
+{
+  "name": "video-metadata-cleaner",
+  "version": "1.0.0",
+  "description": "Simple app to clean video metadata",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": ["video", "metadata", "cleaner", "ffmpeg"],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "fluent-ffmpeg": "^2.1.2",
+    "fs-extra": "^11.1.1",
+    "path": "^0.12.7"
+  },
+  "devDependencies": {},
+  "engines": {
+    "node": ">=14.0.0"
+  }
+} 
